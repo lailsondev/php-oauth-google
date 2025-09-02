@@ -1,0 +1,6 @@
+.idea
+
+/app/database/database.sqlite
+/public/credentials.json
+
+/vendor

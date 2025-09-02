@@ -1,0 +1,18 @@
+{
+    "name": "lailson/login-google",
+    "autoload": {
+        "psr-4": {
+            "app\\": "app/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Lailson Conceicao",
+            "email": "lailsondev@gmail.com"
+        }
+    ],
+    "require": {
+        "google/apiclient": "^2.18",
+        "guzzlehttp/guzzle": "^7.10"
+    }
+}
